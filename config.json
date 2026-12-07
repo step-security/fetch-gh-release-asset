@@ -1,0 +1,17 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "dsaltares/fetch-gh-release-asset",
+    "synced_tag": "1.1.2",
+    "synced_commit": "aa2ab1243d6e0d5b405b973c89fa4d06a2d0fff7",
+    "archived": false
+  },
+  "build": {
+    "package_manager": "yarn@1.22.22",
+    "node_version": "24",
+    "script": "build"
+  }
+}
